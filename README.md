@@ -1,7 +1,8 @@
 ![Alok Muranal](./banner.svg)
 
-| [Portfolio](https://alokmuranal.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/alok-muranal) | [alokmuranal@gmail.com](mailto:alokmuranal@gmail.com) |
-| :---: | :---: | :---: |
+[![Portfolio](https://img.shields.io/badge/Portfolio-alokmuranal.vercel.app-06090F?style=flat-square&logo=vercel&logoColor=00E5FF)](https://alokmuranal.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alok--muranal-06090F?style=flat-square&logo=linkedin&logoColor=8B5CF6)](https://www.linkedin.com/in/alok-muranal)
+[![Email](https://img.shields.io/badge/Email-alokmuranal%40gmail.com-06090F?style=flat-square&logo=gmail&logoColor=F97316)](mailto:alokmuranal@gmail.com)
 
 ### Projects
 
