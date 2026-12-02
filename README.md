@@ -13,7 +13,7 @@
 ### Education
 
 **B.E. in Electronics & Communication Engineering**  
-KLE Institute of Technology (KLEIT), Hubballi · 8.89 CGPA
+KLE Institute of Technology (KLEIT), Hubballi
 
 ### Stack
 
