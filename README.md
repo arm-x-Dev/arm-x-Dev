@@ -1,6 +1,7 @@
 ![Alok Muranal](./banner.svg)
 
-[Portfolio](https://alokmuranal.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/alok-muranal) · [alokmuranal@gmail.com](mailto:alokmuranal@gmail.com)
+| [Portfolio](https://alokmuranal.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/alok-muranal) | [alokmuranal@gmail.com](mailto:alokmuranal@gmail.com) |
+| :---: | :---: | :---: |
 
 ### Projects
 
