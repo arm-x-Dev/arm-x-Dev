@@ -1,4 +1,4 @@
-![Alok Muranal](./banner.svg)
+![Alok Muranal](./Banner.png)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-alokmuranal.vercel.app-06090F?style=flat-square&logo=vercel&logoColor=00E5FF)](https://alokmuranal.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alok--muranal-06090F?style=flat-square&logo=linkedin&logoColor=8B5CF6)](https://www.linkedin.com/in/alok-muranal)
